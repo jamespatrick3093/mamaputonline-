@@ -1,0 +1,226 @@
+<!-- i want to create an online food market named Mamaput online,this should have a header,nav bar,body and footer -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MamaPutOnline</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<!-- i want my header to have a logo,nav bar that contains products,services,customer service and contact us,i also want this to have a search bar on the top left corner -->
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <h2>MamaPutOnline</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Customer Service</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search meals...">
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+     <!-- i want my hero to be divided into two,text on the left and an image on the right with an "order now" button below the text-->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Fresh Nigerian Meals Delivered To Your Doorstep</h1>
+            <p>
+                Don't miss the opportunity to enjoy delicious,
+                steaming hot Nigerian dishes from MamaPutOnline.
+            </p>
+
+            <button>Order Now</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80" alt="Nigerian Food">
+        </div>
+
+    </section>
+
+    <!-- MAIN SECTION -->
+     <!-- i want this to Have a side panel on the left of the main section with items listed there and connecting users to the main section/product cards.also Have at least three rows on the right side of the side panel...with each row have at least 4 product cards.The product cards should identify the product boldly, the quantity and the price in Naira-->
+    <main>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h3>Categories</h3>
+
+            <ul>
+                <li><a href="#soups">Soups</a></li>
+                <li><a href="#rice">Rice Dishes</a></li>
+                <li><a href="#swallow">Swallow Meals</a></li>
+                <li><a href="#snacks">Snacks</a></li>
+                <li><a href="#drinks">Drinks</a></li>
+            </ul>
+        </aside>
+
+        <!-- PRODUCTS -->
+        <section class="products">
+
+            <!-- ROW 1 -->
+            <div class="product-row" id="soups">
+
+                <div class="card">
+                    <img src="images/egusi soup.jpg" alt="Egusi Soup">
+
+                    <h3>Egusi Soup</h3>
+                    <p>Quantity: 1 Bowl</p>
+                    <h4>₦4,500</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/ogbono soup.jpg" alt="ogbono soup">
+                    <h3>Ogbono Soup</h3>
+                    <p>Quantity: 1 Bowl</p>
+                    <h4>₦4,000</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/bitterleaf soup.jpg" alt="bitterleaf soup">
+                    <h3>Bitterleaf Soup</h3>
+                    <p>Quantity: 1 Bowl</p>
+                    <h4>₦4,800</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/afang soup.jpg" alt="afang soup">
+                    <h3>Afang Soup</h3>
+                    <p>Quantity: 1 Bowl</p>
+                    <h4>₦5,000</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+            </div>
+
+            <!-- ROW 2 -->
+            <div class="product-row" id="rice">
+
+                <div class="card">
+                    <img src="images/jollof rice.jpg" alt="jollof rice">
+                    <h3>Jollof Rice</h3>
+                    <p>Quantity: 1 Pack</p>
+                    <h4>₦3,500</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/fried rice.jpg" alt="fried rice">
+                    <h3>Fried Rice</h3>
+                    <p>Quantity: 1 Pack</p>
+                    <h4>₦3,800</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/coconut rice.jpg" alt="coconut rice">
+                    <h3>Coconut Rice</h3>
+                    <p>Quantity: 1 Pack</p>
+                    <h4>₦4,200</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/ofada rice.jpg" alt="ofada rice">
+                    <h3>Ofada Rice</h3>
+                    <p>Quantity: 1 Pack</p>
+                    <h4>₦5,500</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+            </div>
+
+            <!-- ROW 3 -->
+            <div class="product-row" id="swallow">
+
+                <div class="card">
+                    <img src="images/pounded yam and egusi.jpg" alt="pounded yam and egusi">
+                    <h3>Pounded Yam + Egusi</h3>
+                    <p>Quantity: Full Meal</p>
+                    <h4>₦6,000</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/eba and ogbono.jpg" alt="eba and ogbono">
+                    <h3>Eba + Ogbono</h3>
+                    <p>Quantity: Full Meal</p>
+                    <h4>₦5,500</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/amala and ewedu.jpg" alt="amala and ewedu">
+                    <h3>Amala + Ewedu</h3>
+                    <p>Quantity: Full Meal</p>
+                    <h4>₦5,000</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/semo and afang.jpg" alt="semo and afang">
+                    <h3>Semo + Afang</h3>
+                    <p>Quantity: Full Meal</p>
+                    <h4>₦5,800</h4>
+                    <button class="buy-btn">Add to order</button>
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+     <!--Let this footer have a footer  all the social media actual links to redirect client to the MamaputOnline social media handles-->
+
+   <footer>
+
+    <h3>Follow Us</h3>
+
+    <div class="social-links">
+
+        <a href="https://www.facebook.com/yourusername" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="https://www.instagram.com/yourusername" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://x.com/yourusername" target="_blank" aria-label="X">
+            <i class="fab fa-x-twitter"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@yourusername" target="_blank" aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+
+        <a href="https://wa.me/2348012345678" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+    </div>
+
+    <p>&copy; 2026 MamaPutOnline. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
